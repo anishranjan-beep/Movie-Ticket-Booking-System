@@ -5,7 +5,7 @@
 
 ## Project Overview
 
-A simple console-based movie ticket booking system written in **Python 3**. The user can book seats, cancel bookings, and view the seat map. All bookings are saved in a file (`bookings.txt`), so they are loaded again every time the program starts.
+A simple console-based movie ticket booking system written in **Python 3**. The user can book seats, cancel bookings, and view the seat map. All bookings are saved in a file (`bookings.csv`), so they are loaded again every time the program starts.
 
 ## Concepts Used
 
@@ -31,7 +31,7 @@ A simple console-based movie ticket booking system written in **Python 3**. The 
 ## How to Run
 
 1. Install Python 3.
-2. Keep `main.py` and (optionally) `bookings.txt` in the same folder.
+2. Keep `main.py` and (optionally) `bookings.csv` in the same folder.
 3. Run:
 
 ```
@@ -46,7 +46,7 @@ python main.py
 3. Seat map
 ```
 
-## Data File Format (`bookings.txt`)
+## Data File Format (`bookings.csv`)
 
 One booking per line: `seat,name`
 
@@ -81,7 +81,7 @@ A3,Neha
 ```
 movie-ticket-booking/
 ├── main.py
-├── bookings.txt
+├── bookings.csv
 └── README.md
 ```
 

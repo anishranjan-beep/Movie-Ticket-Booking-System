@@ -1,3 +1,0 @@
-A3,Anish
-A4,kumar
-C5,python

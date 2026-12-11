@@ -2,7 +2,7 @@
 
 ## 1. Introduction
 
-The **Movie Ticket Booking System** is a console-based application developed using Python 3. It manages movie seat reservations in a small cinema hall. Users can book seats, cancel bookings, view the seat map, and check the ticket amount. Booking details are stored in a text file so they can be loaded when the program starts again.
+The **Movie Ticket Booking System** is a console-based application developed using Python 3. It manages movie seat reservations in a small cinema hall. Users can book seats, cancel bookings, view the seat map, and check the ticket amount. Booking details are stored in a csv file so they can be loaded when the program starts again.
 
 ## 2. Project Details
 
@@ -16,7 +16,7 @@ The **Movie Ticket Booking System** is a console-based application developed usi
 | Seat arrangement | 3 rows (A, B, C), with 5 seats in each row |
 | Seat labels | A1–A5, B1–B5, and C1–C5 |
 | Ticket price | Rs. 200 per seat |
-| Booking data file | `bookings.txt` |
+| Booking data file | `bookings.csv` |
 
 ## 3. Objectives
 
@@ -34,7 +34,7 @@ The **Movie Ticket Booking System** is a console-based application developed usi
 - **Cancel a booking:** Removes an existing reservation so the seat becomes available again.
 - **View seat map:** Displays the status of seats in rows A, B, and C.
 - **Calculate amount:** Calculates the ticket cost at Rs. 200 per seat.
-- **File handling:** Uses `bookings.txt` to save and reload booking details.
+- **File handling:** Uses `bookings.csv` to save and reload booking details.
 - **Seat availability:** Tracks the number of unbooked seats and identifies when the hall is full.
 
 ## 5. Python Concepts Used
@@ -43,13 +43,13 @@ The **Movie Ticket Booking System** is a console-based application developed usi
 - **Functions:** Separates tasks such as booking, cancellation, displaying seats, loading, and saving.
 - **Conditional statements:** Validate seat codes and check booking status.
 - **Loops:** Process rows, seats, and booking records.
-- **File handling:** Reads from and writes to `bookings.txt`.
+- **File handling:** Reads from and writes to `bookings.csv`.
 - **Exception handling:** Can handle cases such as the booking file not existing when the program starts.
 
 ## 6. Program Workflow
 
 1. Start the program and initialize all 15 seats as available.
-2. Load previously saved bookings from `bookings.txt`.
+2. Load previously saved bookings from `bookings.csv`.
 3. Display the menu: Book, Cancel, or Seat Map (and an exit option if included in the implementation).
 4. Perform the selected operation after validating the user's input.
 5. Update the seat information and save the changed bookings to the file.
@@ -112,7 +112,7 @@ The problem statement does not specify the difficulties actually encountered dur
 - Validating seat codes such as A1 to C5 and rejecting invalid entries.
 - Checking whether a seat is already booked before accepting a new booking.
 - Keeping the seat map, available-seat count, and booking records consistent after booking or cancellation.
-- Reading and writing booking details correctly in `bookings.txt`.
+- Reading and writing booking details correctly in `bookings.csv`.
 - Handling the first program run when no booking file exists yet.
 
 ## 9. Conclusion

@@ -26,7 +26,7 @@ A simple console-based movie ticket booking system written in **Python 3**. The 
 2. **Cancel** – Cancel an existing booking.
 3. **Seat Map** – Display the hall (`_` = free, `X` = booked) and the seats left.
 4. **Validation** – Rejects invalid seats (e.g. `Z9`) and already booked seats.
-5. **File saving** – Bookings are loaded from `bookings.txt` at start and saved after every change.
+5. **File saving** – Bookings are loaded from `bookings.csv` at start and saved after every change.
 
 ## How to Run
 
